@@ -1,0 +1,107 @@
+[
+  {
+    "assessment_id": "A001",
+    "name": "General Ability Test",
+    "category": "Cognitive",
+    "skills": ["logical reasoning", "problem solving", "numerical ability"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A002",
+    "name": "Numerical Reasoning Test",
+    "category": "Cognitive",
+    "skills": ["numerical analysis", "data interpretation", "quantitative skills"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A003",
+    "name": "Verbal Reasoning Test",
+    "category": "Cognitive",
+    "skills": ["verbal ability", "reading comprehension", "communication"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A004",
+    "name": "Inductive Reasoning Test",
+    "category": "Cognitive",
+    "skills": ["pattern recognition", "abstract thinking", "logic"],
+    "job_levels": ["mid", "senior"]
+  },
+  {
+    "assessment_id": "A005",
+    "name": "Personality Questionnaire",
+    "category": "Personality",
+    "skills": ["teamwork", "leadership", "emotional intelligence"],
+    "job_levels": ["mid", "senior"]
+  },
+  {
+    "assessment_id": "A006",
+    "name": "Situational Judgment Test",
+    "category": "Behavioral",
+    "skills": ["decision making", "ethics", "workplace behavior"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A007",
+    "name": "Leadership Assessment",
+    "category": "Leadership",
+    "skills": ["leadership", "strategic thinking", "people management"],
+    "job_levels": ["senior"]
+  },
+  {
+    "assessment_id": "A008",
+    "name": "Technical Aptitude Test",
+    "category": "Technical",
+    "skills": ["technical knowledge", "analytical thinking", "problem solving"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A009",
+    "name": "Coding Ability Test",
+    "category": "Technical",
+    "skills": ["programming", "algorithms", "data structures"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A010",
+    "name": "Data Analysis Test",
+    "category": "Technical",
+    "skills": ["data analysis", "sql", "statistics"],
+    "job_levels": ["mid"]
+  },
+  {
+    "assessment_id": "A011",
+    "name": "Communication Skills Test",
+    "category": "Behavioral",
+    "skills": ["communication", "presentation", "interpersonal skills"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A012",
+    "name": "Sales Aptitude Test",
+    "category": "Functional",
+    "skills": ["negotiation", "persuasion", "customer handling"],
+    "job_levels": ["entry", "mid"]
+  },
+  {
+    "assessment_id": "A013",
+    "name": "Customer Service Test",
+    "category": "Functional",
+    "skills": ["customer support", "empathy", "problem resolution"],
+    "job_levels": ["entry"]
+  },
+  {
+    "assessment_id": "A014",
+    "name": "Managerial Judgment Test",
+    "category": "Leadership",
+    "skills": ["decision making", "conflict management", "planning"],
+    "job_levels": ["mid", "senior"]
+  },
+  {
+    "assessment_id": "A015",
+    "name": "Workplace Safety Assessment",
+    "category": "Compliance",
+    "skills": ["risk awareness", "safety compliance", "attention to detail"],
+    "job_levels": ["entry"]
+  }
+]
