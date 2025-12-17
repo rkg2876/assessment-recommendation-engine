@@ -3,6 +3,7 @@ import json
 from schemas import JobRequest
 from recommendation_engine import recommend_assessments
 from text_utils import clean_text
+from genai_explainer import generate_genai_explanation
 
 app = FastAPI(
     title="SHL Assessment Recommendation Engine",
@@ -31,9 +32,16 @@ def recommend(request: JobRequest):
             "category": assessment["category"],
             "confidence_score": round(float(score), 2)
         })
+        genai_explanation = generate_genai_explanation(
+          request.job_description,
+          recommendations
+        )
+
+
 
     return {
         "job_level": request.job_level,
         "total_recommendations": len(recommendations),
-        "recommendations": recommendations
+        "recommendations": recommendations,
+        "genai_explanation": genai_explanation
     }
